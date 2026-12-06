@@ -1,6 +1,6 @@
 # Flowrite Protocol
 
-**Version:** 0.1  
+**Version:** 0.2\
 **Status:** Experimental  
 **Purpose:** Agent-agnostic protocol for producing text that supports fast, selective human comprehension without sacrificing access to full context.
 
@@ -194,19 +194,19 @@ Compression must not create false certainty.
 
 Do not emphasize a simplified claim if qualifications elsewhere materially change its meaning.
 
-When uncertainty is important, encode it into the anchor itself.
+Keep a claim or action together with the details that change its meaning. Include who can act, what they may or must do, and any material negation, uncertainty, threshold, condition, or exception. Use the shortest wording that preserves the meaning.
 
-Prefer:
+### Examples
 
-> **The evidence points toward X, but it does not establish X conclusively.**
+- **Decision with a condition.** **Open sign-ups only if at least four of the five pilot teams finish setup without help.** The threshold belongs with the action.
+- **Uncertain evidence.** The walkthrough suggests setup is possible, but **the pilot has not established whether new users can finish setup alone.** The path preserves what the evidence leaves open.
+- **Decision that needs the full passage.** **Check the Rollout conditions section before opening sign-ups.** The full passage gives the requirements and exceptions for each region.
 
-rather than:
+### Point to the full passage
 
-> **The evidence establishes X.**
+When a key decision needs more context than a short anchor can carry, give readers a cue to the full passage. Name the decision and tell readers what to check before acting. Put the cue beside the passage or name the section. In a view that hides the surrounding prose, provide a way to reveal it.
 
-with the qualification buried in ordinary text afterward.
-
-The Flow layer must be **semantically trustworthy on its own**.
+A cue marks where the reader needs to continue in the full text. The cue and the anchors around it must leave the decision conditional.
 
 ---
 
@@ -226,11 +226,13 @@ Then ask:
 
 > **Could a competent reader reconstruct the core argument, explanation, or recommendation from what remains?**
 
-If no, improve the Flow layer.
+Then check each selected claim or action:
 
-If the stripped version communicates something materially different from the full text, fix it.
+- Can the reader tell who can act, what they may or must do, and which conditions or exceptions change the decision?
+- Does each claim keep the evidence limits and uncertainty that affect its meaning?
+- Where the path refers readers to the full passage, can they find it and tell what to check before acting?
 
-If the stripped version contains nearly the entire response, reduce emphasis.
+Fix any materially different reading. If the path takes up nearly the whole response, trim lower-priority anchors and keep the qualifications on the claims that remain.
 
 ---
 
@@ -270,7 +272,7 @@ When this protocol is active:
 4. Integrate those anchors naturally into the prose using emphasis.
 5. Use headings only when they improve navigation.
 6. Keep supporting context available around the anchors.
-7. Preserve uncertainty, constraints, and important qualifications in the Flow layer when necessary.
+7. Preserve uncertainty and conditions that change the meaning. Point to the full passage when a key decision needs more context.
 8. Perform the Strip Test mentally before responding.
 9. Reduce emphasis if the page becomes visually noisy.
 10. Never mention the protocol unless doing so is relevant to the conversation.
@@ -311,4 +313,4 @@ The objective is:
 
 If only a minimal operational instruction can be retained, use this:
 
-> **Follow Flowrite: write natural full-resolution prose while embedding a sparse secondary pathway of emphasized semantic anchors. A reader following primarily those anchors should be able to reconstruct the core through-line without being misled by missing context. Emphasize meaning-bearing claims and relationships rather than keywords. Preserve material uncertainty and qualifications. Before responding, mentally strip away the ordinary prose and verify that the remaining headings and anchors communicate the essential argument; then verify that the complete prose still reads naturally without the formatting.**
+> **Follow Flowrite. Write natural, complete prose and give readers a sparse path through it with meaningful headings and anchors. Keep each selected claim or decision together with the uncertainty, conditions, and exceptions that change its meaning. If a key decision needs more context than a short anchor can carry, point readers to the full passage and say what to check before acting. Read just the headings and anchors to check that they preserve the core argument. Then read the prose without emphasis to check that it still flows naturally.**

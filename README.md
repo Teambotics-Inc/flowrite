@@ -23,6 +23,8 @@ A document written with Flowrite has two complementary layers:
 
 Semantic anchors should communicate **claims and relationships**, not just highlighted keywords. They should remain accurate when read apart from surrounding prose.
 
+Keep the conditions that change a decision with its anchor. If a key decision needs more context, tell readers what to check and point them to the full passage. For example, **Check the Rollout conditions section before opening sign-ups.**
+
 For example:
 
 **Flowrite:** **The bottleneck is human comprehension, not machine generation.** More text is useful only when readers can locate and evaluate what matters.
@@ -33,7 +35,7 @@ The first emphasis is a coherent proposition. The second requires the reader to 
 
 ## Three checks
 
-1. **Strip Test** — Read only the headings and emphasized anchors. Does the essential argument still hold, including important qualifications?
+1. **Strip Test** — Read only the headings, anchors, and essential labels. Do claims keep their important qualifications? Can readers find the full passage when a decision needs more context?
 2. **Naturalness Test** — Remove the emphasis. Does the complete text still read well?
 3. **Attention Test** — Does each anchor direct attention to meaning rather than decorate the page?
 
@@ -43,23 +45,21 @@ There is no required amount of bold text. **Emphasis density follows the argumen
 
 Include this short instruction in your agent's writing guidance:
 
-> Follow Flowrite: write natural full-resolution prose while embedding a sparse secondary pathway of emphasized semantic anchors. A reader following primarily those anchors should be able to reconstruct the core through-line without being misled by missing context. Emphasize meaning-bearing claims and relationships rather than keywords. Preserve material uncertainty and qualifications. Before responding, mentally strip away the ordinary prose and verify that the remaining headings and anchors communicate the essential argument; then verify that the complete prose still reads naturally without the formatting.
+> Follow Flowrite. Write natural, complete prose and give readers a sparse path through it with meaningful headings and anchors. Keep each selected claim or decision together with the uncertainty, conditions, and exceptions that change its meaning. If a key decision needs more context than a short anchor can carry, point readers to the full passage and say what to check before acting. Read just the headings and anchors to check that they preserve the core argument. Then read the prose without emphasis to check that it still flows naturally.
 
 See the protocol's [complete operational guidance](FLOWRITE_PROTOCOL.md#18-compact-instruction-for-agent-context) for the full criteria.
 
 ## Specification
 
-Read **[Flowrite Protocol v0.1](FLOWRITE_PROTOCOL.md)** for definitions, principles, emphasis rules, tests, and the complete agent instruction.
-
-The protocol rules are unchanged from the initial v0.1 specification. Changes to the protocol should be proposed separately from editorial improvements to this README.
+Read **[Flowrite Protocol v0.2](FLOWRITE_PROTOCOL.md)** for the full guidance and examples. The [Strip Test pilot](evaluation/strip-test-pilot.md) records how the examples were checked.
 
 ## Project status
 
-**v0.1 · Experimental.** Flowrite is a documented writing approach, not a tested claim of universal reading-speed or comprehension improvement. Evaluation methods and examples may evolve with use.
+**v0.2 · Experimental.** The pilot checks what readers can infer from the highlighted path. Reading speed and overall comprehension would require a separate study.
 
 ### Contributing
 
-Issues and pull requests are welcome for corrections, examples, accessibility considerations, and proposals to improve the protocol. Please distinguish proposed changes from the original v0.1 specification.
+Issues and pull requests are welcome for corrections, examples, accessibility considerations, and proposals to improve the protocol.
 
 ### Licensing
 
