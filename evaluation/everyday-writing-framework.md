@@ -29,7 +29,7 @@ The first example tests a short regional condition. The second tests a threshold
 
 1. Select three everyday source passages: an assistant reply, a project update, and an explanation. Add one dense passage with interacting conditions and a cue to a longer section.
 2. Before writing either path, create an answer key for each passage. Mark the actor, permitted or required action, timing or threshold, negation, uncertainty, exception, and any follow-up condition. Specify what counts as a correct direct recovery and what named passage a reader should find for an intentional referral.
-3. Create v0.1 and candidate paths from identical source wording. Proposed minimum: 10 readers. Each of the four source items must receive at least five responses per version. Balance assignments across readers; no reader sees both versions of the same source.
+3. Create v0.2 and candidate paths from identical source wording. Proposed minimum: 10 readers. Each of the four source items must receive at least five responses per version. Balance assignments across readers; no reader sees both versions of the same source.
 4. For each item, show only the assigned path. Give the reader up to 10 seconds to state the action, who may act, when it applies, and the condition or exception. Record the answer before showing the source.
 5. When the path includes a referral cue, ask the reader to locate the named passage within 15 seconds and state whether they would act before checking it.
 6. Separately show the complete text without emphasis and rate Naturalness and Attention for both versions using the same 5-point prompts. Record source words in each path and response times, but do not set a word-retention or speed-improvement target.
@@ -39,7 +39,7 @@ The first example tests a short regional condition. The second tests a threshold
 
 - **10-second decision scan:** Can a reader state the action and its decisive qualification from the path alone? Proposed pass: at least 80% correct for each case.
 - **15-second referral find:** When the cue names a full-text passage, can the reader locate it within 15 seconds and identify it as a required check before acting? Proposed pass: at least 80% successful for each referral case.
-- **Naturalness and Attention:** Proposed pass: the candidate median rating is no lower than v0.1 on either check. Review case-level drops separately; do not hide them in an overall average.
+- **Naturalness and Attention:** Proposed pass: the candidate median rating is no lower than v0.2 on either check. Review case-level drops separately; do not hide them in an overall average.
 - **Condition accounting:** Every answer-key condition that changes the decision must either appear in the path or be represented by a clear action-gating cue to the named passage. For a cue-only condition, a correct response means the reader knows the decision remains conditional and knows what to inspect.
 - **False authorization:** No candidate path may lead a reader to choose an action the source rules out. Proposed threshold: zero such responses.
 - **Word share and timing:** Record both as diagnostics. There is no minimum or maximum anchor density and no claim that a shorter path or faster answer is inherently better.
