@@ -1,7 +1,7 @@
 # Flowrite Protocol
 
-**Version:** 0.2\
-**Status:** Experimental  
+**Version:** 0.3 candidate\
+**Status:** Draft for evaluation; v0.2 remains the current published baseline  
 **Purpose:** Agent-agnostic protocol for producing text that supports fast, selective human comprehension without sacrificing access to full context.
 
 ---
@@ -138,6 +138,8 @@ Use emphasis deliberately and sparsely.
 
 There is **no fixed percentage of text that must be emphasized**. Density should follow information structure.
 
+For everyday writing—including assistant replies, project updates, and explanations—choose a path proportionate to the task. A short reply may need one anchor or none; a dense update may need headings, several anchors, and a cue to a full passage. Do not add emphasis to meet a quota.
+
 ---
 
 ## 8. Progressive Resolution
@@ -208,6 +210,20 @@ When a key decision needs more context than a short anchor can carry, give reade
 
 A cue marks where the reader needs to continue in the full text. The cue and the anchors around it must leave the decision conditional.
 
+### Everyday writing examples
+
+**Project update source:** “We can open sign-ups Monday in Canada and the US. Keep Quebec closed until Legal approves the translated consent text.”
+
+- **Weak path:** “Open sign-ups Monday.” This drops the regions and the Quebec gate.
+- **Candidate path:** “Open sign-ups Monday in Canada and the US. Keep Quebec closed until Legal approves the translated consent text.”
+
+**Dense decision source:** “Start with five teams. Open sign-ups only if four teams finish setup without help and support can cover every launch region. Leave a region closed if local training materials are still pending. The checks apply again when a region is added later.”
+
+- **Weak path:** “Start with five teams; open sign-ups after four finish setup.”
+- **Candidate path:** “Start with five teams. Open sign-ups only after four unassisted setups and confirmed support for each launch region; keep any region with pending training materials closed. Repeat the checks when adding a region.”
+
+These are illustrative examples, not prescribed wording. When the full condition set cannot fit naturally in the path, name the passage and make clear what must be checked before acting.
+
 ---
 
 ## 12. Flowrite Self-Test
@@ -233,6 +249,10 @@ Then check each selected claim or action:
 - Where the path refers readers to the full passage, can they find it and tell what to check before acting?
 
 Fix any materially different reading. If the path takes up nearly the whole response, trim lower-priority anchors and keep the qualifications on the claims that remain.
+
+---
+
+The candidate procedure and provisional thresholds for a reader pilot are recorded in [the everyday-writing evaluation framework](evaluation/everyday-writing-framework.md). They do not change the flexible-density rule.
 
 ---
 
